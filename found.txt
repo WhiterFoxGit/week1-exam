@@ -1,0 +1,2 @@
+ERROR 2** is success, 3** is fault, 4** is problems on my side, 5** is problems on servers side
+for example error in lowercase
